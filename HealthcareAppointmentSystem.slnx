@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HealthcareAppointmentSystem.Tests/HealthcareAppointmentSystem.Tests.csproj" />
+  <Project Path="HealthcareAppointmentSystem/HealthcareAppointmentSystem.csproj" />
+</Solution>
