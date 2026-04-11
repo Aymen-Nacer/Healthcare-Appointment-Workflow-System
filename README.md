@@ -103,3 +103,6 @@ Set `VITE_API_URL=http://localhost:5092` in `frontend/.env` for local dev.
 | POST   | /api/medical-records              | Doctor        |
 | GET    | /api/medical-records/{apptId}     | All roles     |
 | GET    | /api/audit-logs                   | Admin         |
+
+
+![Image](https://github.com/user-attachments/assets/fca856dd-b792-463b-98e2-1369aa25758c)
