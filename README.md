@@ -105,4 +105,4 @@ Set `VITE_API_URL=http://localhost:5092` in `frontend/.env` for local dev.
 | GET    | /api/audit-logs                   | Admin         |
 
 
-![Image](https://github.com/user-attachments/assets/fca856dd-b792-463b-98e2-1369aa25758c)
+![Image](https://github.com/user-attachments/assets/e71fec2d-10d6-4ad5-a39c-4fd7f3bfb1eb)
